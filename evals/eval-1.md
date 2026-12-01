@@ -4,6 +4,26 @@ Accuracy: (pending labels)
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
+| 1a231793d535cfba | Revisa los horarios de tu vuelo a Cajamarca | info@info.latam.com | LATAM pre-trip notice: flight LP2291 Lima to Cajamarca Wed Dec 2 at 05:05, LIM Terminal 1, be at airport by 3:05, boarding gate 4:25. Reservation YUPXUU. | urgent | TODO | |
+| 1a22e84c54550d64 | La compra con tu tarjeta BBVA ha sido rechazada | procesos@bbva.com.pe | BBVA: card purchase at SKY AIRLINE for USD 63.34 on 30/11 rejected due to wrong CVV; not charged. Generate a new dynamic CVV in the BBVA app to retry. | urgent | TODO | |
+| 1a22e58745350dc3 | We're retiring Dispatch, starting December 7 | no-reply@email.claude.com | Claude is retiring Dispatch in stages from Dec 7; copy or download memory, chats and scheduled tasks within 30 days of the in-app notice; local scheduled tasks will stop. | non-urgent-needs-reply | TODO | |
+| 1a22e4ac22b5f440 | A Successful Retest Of The Correction Low | account@seekingalpha.com | November's volatility looks like a healthy correction, not a bear market, as leadership rotates from hypergrowth; plus Cyber Monday 20% off promo. | fyi | TODO | |
+| 1a231b4579034f3f | Final days for your Black Friday offer | no-reply@p.simplywall.st | Black Friday wraps up soon. Here's what annual Premium gets you. | noise | TODO | |
+| 1a22ccf585b9afc0 | IREN: The $4 Billion Story Wall Street Misunderstands | account@seekingalpha.com | IREN secured contracts generating $22 million annually per MW, with customer prepayments covering up to 90% of GPU CapEx. | fyi | TODO | |
+| 1a2316ef0d8e7081 | A Green Finish to November | newsletters-noreply@linkedin.com | Wall Street Oasis LinkedIn newsletter: market snapshot on November's close, plus job offer program promo. | fyi | TODO | |
+| 1a2316b466dc2e50 | Last chance! Get 20% off all services | subscriptions@seekingalpha.com | It's the last day of our sale. | noise | TODO | |
+| 1a2315e74710f2cb | Final hurdles of wild 2026 | morningbid@thomsonreuters.com | Reuters Morning Bid US: what matters in US and global markets today, by Mike Dolan. | fyi | TODO | |
+| 1a23126b79c87a3f | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Google Calendar daily agenda: no events scheduled for Tue Dec 1, 2026. | noise | TODO | |
+| 1a230eb125db044f | Understanding Gen Z 'treat-onomics' | publishing@email.mckinsey.com | McKinsey Mind the Gap: small splurges, huge plot twist. Consumer economics of Gen Z treat spending. | fyi | TODO | |
+| 1a22f4f25e54ac0f | "ME QUEDE SIN GARANTIA" | noreply@redditmail.com | r/Lima_Peru post about losing a rental deposit after returning an apartment. | noise | TODO | |
+| 1a22eb69bb258bee | Tu status semanal de Pro Rewards | rappi@hello.rappi.com.pe | Rappi Pro Rewards weekly status: 1 stamp collected, complete 5 for a free order. | noise | TODO | |
+| 1a22e6c743515a45 | Join Now for 6 Months for $79.99 | cnbcpro@response.cnbc.com | CNBC Pro Cyber offer: join for 6 months for $79.99. | noise | TODO | |
+| 1a22e67772bf07ca | The AI readiness gap | publishing@email.mckinsey.com | McKinsey: bridge the AI readiness divide. | fyi | TODO | |
+| 1a22dff1a29507f7 | Global Economics Intelligence executive summary, October 2026 | publishing@email.mckinsey.com | McKinsey Global Economics Intelligence executive summary for October 2026. | fyi | TODO | |
+| 1a22deb6b08f40a6 | Cyber Monday: What makes the AI shortlist? | publishing@email.mckinsey.com | McKinsey: brands become more AI-catching; what gets products onto AI shopping shortlists. | fyi | TODO | |
+| 1a22d9307ecd9e4b | Stocks that have a history of rising in December | cnbcpro@response.cnbc.com | CNBC Pro Analyst Calls: stocks struggled in November; history shows these names could do well in December. Includes subscription promo. | fyi | TODO | |
+| 1a22d68847b371fc | Euro zone firms are absorbing higher energy costs, Lagarde says | thomsonreuters@mail.sailthru.com | Reuters: ECB's Lagarde says euro zone firms are absorbing higher energy costs and accepting lower margins, explaining muted inflation pass-through. | fyi | TODO | |
+| 1a22d294d642400a | The price of scaling AI | publishing@email.mckinsey.com | McKinsey Data Points: the price of scaling AI. Test your knowledge. | fyi | TODO | |
 | 1a00fa2f32c91993 | Is Excel dead now? | hello@nicolasboucher.online | Newsletter argues Excel alone isn't enough now that AI is in the ribbon; promotes a live AI-in-Excel masterclass tomorrow with 3 tips for using AI in spreadsheets. | fyi | TODO | |
 | 1a00f9845976435e | What's next for Luigi Mangione? | thedailydocket@thomsonreuters.com | Reuters legal newsletter: Mangione pleads guilty to federal charges, sets up double jeopardy fight over NY state murder case; plus other legal news roundup. | noise | TODO | |
 | 1a00f8017e6b04a1 | Ballroom fever | noreply@polymarket.com | Daily Polymarket newsletter: White House ballroom SCOTUS appeal, Karoline Leavitt departure odds, prediction market highlights and breaking markets. | fyi | TODO | |
