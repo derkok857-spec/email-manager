@@ -1,9 +1,29 @@
 # Eval #1: Email Triage Classification
 
-Accuracy: 18 / 25 = 72%
+Accuracy: (pending labels)
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
+| 1a232c02f2ca7832 | Your STAGE Academy receipt #1061-3676 | receipts@stripe.com | Stripe receipt: Derek paid $199.00 on Dec 2 for the STAGE Black Friday Bundle (STAGE Academy + Bootcamp + Insights + Live Q&A). Purchase record, no action needed. | fyi | TODO |  |
+| 1a236950537dca40 | Ends Tomorrow: Join for 6 months for $79.99 | cnbcpro@response.cnbc.com | CNBC Pro subscription promo: best deal of the year, 6 months for $79.99, offer ends tomorrow. | noise | TODO |  |
+| 1a23686fe5b0bb5b | Farewell to the Oracle of Omaha | newsletters-noreply@linkedin.com | Daily Peel (Wall Street Oasis) market wrap via LinkedIn, leading with Warren Buffett's farewell, plus market snapshot and a promoted job-offer bootcamp ad. | fyi | TODO |  |
+| 1a23684cf2aa9b19 | Homage to Omaha | morningbid@thomsonreuters.com | Reuters Morning Bid US newsletter by Mike Dolan on what matters in US and global markets today, themed on Buffett/Omaha. | fyi | TODO |  |
+| 1a2335f95a99aedb | ¡PINTADOS YA ESTÁ LISTO PARA QUE LO DESCUBRAS! 🎨 | notificacion@pchujoy.com | PChuJoy raffle/lottery marketing email announcing a new 'Pintados' game, weekly prizes and daily benefits. | noise | TODO |  |
+| 1a2365ac7c041e29 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar notice: no events scheduled today, Wed Dec 2 2026. No content or action needed. | noise | TODO |  |
+| 1a235dc2baf45e71 | December edition: AI, ambition and what's ahead | newsletters-noreply@linkedin.com | Deutsche Bank LinkedIn newsletter (December edition) on how technology, partnerships and AI shape the bank's outlook. | fyi | TODO |  |
+| 1a235788c9c8cf42 | The next frontier in protecting infrastructure. Plus, the wellness boom and bumpy airline profits | publishing@email.mckinsey.com | McKinsey Perspectives digest: infrastructure protection, the wellness market boom, and airline profitability. | fyi | TODO |  |
+| 1a2352bca673ba44 | Online sales surge on Black Friday, Cyber Monday | newsletters-noreply@linkedin.com | Mastercard 'Inside the Circles' LinkedIn newsletter on record online sales over Black Friday and Cyber Monday, plus payments/tech trends. | fyi | TODO |  |
+| 1a233edae002ed8e | Your Uber account is scheduled to be deleted | no-reply@uber.com | Uber says the account will be deleted in 30 days due to inactivity unless Derek logs in via the app or Uber.com within 30 days. | non-urgent-needs-reply | TODO |  |
+| 1a233b6263e1a713 | Mercados globales: la confianza en la IA lidera el rally, la inflación persiste y una Fed más restrictiva que aplana la curva | newsletters-noreply@linkedin.com | Credicorp Capital market newsletter: equities rebound on AI confidence, persistent inflation, hawkish Fed flattening the curve. | fyi | TODO |  |
+| 1a233b36b91f5f1d | Updates to Dub Partner Terms | notifications@mail.dub.co | Dub updated its Partner Terms (effective Nov 30, 2026): Dub acts as limited agent to collect and pay out commissions. Continued use means acceptance; no action required. | fyi | TODO |  |
+| 1a23371e76ee2d2d | Join us this Thursday for a McKinsey Live session on the future of banking | publishing@email.mckinsey.com | McKinsey invite to an optional McKinsey Live webinar this Thursday on the future of banking. 'Save your spot', no required action. | fyi | TODO |  |
+| 1a233156b4d13d91 | The unit of activation: How industrial companies can make AI work | publishing@email.mckinsey.com | McKinsey article on how industrial companies can scale AI by focusing on single workflows. | fyi | TODO |  |
+| 1a232b790b0d79fa | Is Japan due for a business reset? | publishing@email.mckinsey.com | McKinsey article on Japan's economic growth potential and a possible corporate reset. | fyi | TODO |  |
+| 1a232751da151575 | ¿Cómo fue tu experiencia? | noreply@mercadolibre.com | Mercado Libre automated satisfaction survey asking Derek to rate his recent experience. | noise | TODO |  |
+| 1a2325e3828e5956 | Trump to get Nvidia stake? | noreply@polymarket.com | Polymarket newsletter: Nvidia up ~4% on speculation the US government could take a stake; odds 6x'd in the last week. | fyi | TODO |  |
+| 1a2324f41c35e81e | AI economics in action: What four companies have done and learned | publishing@email.mckinsey.com | McKinsey article on AI economics ('the trillion-token question') with lessons from four companies. | fyi | TODO |  |
+| 1a2322588713a4dc | This offer ends in a few days 🕐 | cnbcpro@response.cnbc.com | CNBC Pro subscription promo: 6 months for $79.99 (down from $149.99), only a few days left. | noise | TODO |  |
+| 1a23213a71439320 | 📉 Europe's Inflation Slowdown | community@amplifyme.com | AmplifyME market newsletter: Eurozone inflation slows to 3.7%, Lagarde becomes WEF Chair, UK manufacturing PMI beats estimates. | fyi | TODO |  |
 | 1a05774085a30b48 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar notice: no events scheduled today, lun 31 ago 2026, for Derek's calendar. No content or action needed. | noise | TODO |  |
 | 1a057700dfb3c977 | Rate Hike Bets Are Back | newsletters-noreply@linkedin.com | Daily Peel (Wall Street Oasis) market wrap: Fed Chair Warsh's hawkish Jackson Hole speech, rate hike odds rise to 59%, PayPal/Marvell/Elastic/Workday earnings moves. | fyi | TODO |  |
 | 1a056ce6f13163ab | Welcome to the Data Analyst in Python track | team@datacamp.com | DataCamp automated course-track welcome email describing the Data Analyst in Python curriculum (pandas, NumPy, hypothesis testing). Marketing/onboarding template, no news content. | noise | TODO |  |
