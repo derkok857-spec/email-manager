@@ -1,6 +1,6 @@
 # Eval #2: Reply Draft Quality (LLM-as-Judge)
 
-Average score: 13.6 / 16
+Average score: 13.4 / 16
 
 ---
 
@@ -159,3 +159,25 @@ Average score: 13.6 / 16
 - Length: 3 - Roughly matches the weight of the notice once you strip out the boilerplate links and legal text.
 - Context: 4 - Names the specific project, the 30-day deletion window, and the 30-day post-deletion restore option with no hallucination.
 - Actionability: 3 - States a concrete next step (check the Console) and closes the loop, but leaves the actual decision open rather than committing to one outcome.
+
+---
+
+## Your Uber account is scheduled to be deleted (ThreadId: 1a233edae002ed8e)
+
+**From:** no-reply@uber.com
+**Incoming:** Uber warns the account will be deleted in 30 days for inactivity unless Derek logs in via the app or Uber.com.
+**Draft:**
+> Hi Uber team,
+>
+> Please keep my account active. I'll log in through the app this week so it doesn't get deleted.
+>
+> Thanks,
+> Derek
+
+**Scores (total: 12/16):**
+- Tone: 4 - Short, plain, and natural with a contraction and no AI tells.
+- Length: 4 - Two sentences fits a brief automated notice.
+- Context: 3 - Engages with the deletion warning and the log-in fix, but ignores that the sender is a no-reply address.
+- Actionability: 1 - Replying to no-reply@uber.com does nothing; the only real action is logging in, so the draft cannot move anything forward.
+
+---
