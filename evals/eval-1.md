@@ -1,6 +1,6 @@
 # Eval #1: Email Triage Classification
 
-Accuracy: (pending labels)
+Accuracy: 18 / 25 = 72.0%
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1255,3 +1255,23 @@ Accuracy: (pending labels)
 | 1a22278f6ed9bcdb | Compounding Quality posted new notes | no-reply@substack.com | Compounding Quality Substack notes: Peter Lynch compounded at 29.2% a year for 13 years; playbook summarizing his investment strategy. | fyi | TODO |  |
 | 1a2239a86599da6f | Detalles de tu próximo vuelo | opcion@upgrade.lan.com | LATAM upsell email inviting Derek to bid for a seat upgrade on his next flight. Optional promo, no required action. | noise | TODO |  |
 | 1a22690a7e6dc493 | Hoy se acaba el Black Friday de Emprende Aprendiendo | newsletter@emprendeaprendiendo.com | Emprende Aprendiendo Black Friday: last day to buy the course pack, closes tonight 23:59 Madrid time. | noise | TODO |  |
+| 1a23a03fb5fdde10 | New idea by Mihai_Iacob — check it out | noreply@tradingview.com | TradingView: followed analyst Mihai_Iacob published new XAUUSD ideas: gold consolidation could precede a bigger move, and an essay on how over-seeking certainty hurts trading decisions. | fyi | TODO |  |
+| 1a2374857f711900 | IREN: Most shorted stocks on Wall Street | account@seekingalpha.com | SA Breaking News: as December begins, investors watch heavily shorted stocks (incl. IREN) that could see heightened volatility. | fyi | TODO |  |
+| 1a2373f09f884cd9 | PENG: BofA's screen of SMID-cap stocks leading on AI productivity mentions | account@seekingalpha.com | SA Breaking News: small caps (IWM) haven't yet reaped AI productivity gains; BofA screens SMID-caps leading on AI productivity mentions, incl. PENG. | fyi | TODO |  |
+| 1a23bb3227e3b051 | Seven Straight Wins for the Dow | newsletters-noreply@linkedin.com | Wall Street Oasis daily market newsletter via LinkedIn: market snapshot as the Dow posts seven straight gains. | fyi | TODO |  |
+| 1a23bb079e156feb | Warren Buffett, el hombre que nos enseñó a pensar como inversores | noreply@news.pablogiltrader.com | Pablo Gil 'The Trader' newsletter nº184: essay on Warren Buffett and investor mindset. | fyi | TODO |  |
+| 1a23ba648a65b573 | Thank You, Warren Buffett | qualitycompounding@substack.com | Compounding Quality Substack: 'The Greatest Investor Ever', tribute and lessons from Warren Buffett. | fyi | TODO |  |
+| 1a23b9e5f47844c0 | Last Chance: Offer Ends Today 🚨 | cnbcpro@response.cnbc.com | CNBC Pro subscription promo: 6 months for $79.99, offer ends today. | noise | TODO |  |
+| 1a23b6f4bec77dec | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar daily agenda: no events scheduled for Thu Dec 3, 2026. | noise | TODO |  |
+| 1a2397f5a3388f65 | "Contratar una escort, no fué lo que esperaba" | noreply@redditmail.com | Reddit digest pushing a trending r/cuentaleareddit personal anecdote post. | noise | TODO |  |
+| 1a238dda909a4360 | Will AI break encryption? | reuters_ai@thomsonreuters.com | Reuters Artificial Intelligencer weekly AI newsletter: whether AI could break encryption, plus research on the human-AI handoff. | fyi | TODO |  |
+| 1a238d3ba8bb82db | You’re invited: Practical steps to land your next role. | linkedin@em.linkedin.com | LinkedIn Career Talks event invite with expert tips on landing your next role; optional, no deadline-bound ask. | fyi | TODO |  |
+| 1a238c435aac56d3 | Derek, get more out of your meetings | editors-noreply@linkedin.com | LinkedIn promo for a webinar with Granola's head of customer success on cutting meeting admin with an AI notetaker. | noise | TODO |  |
+| 1a238a8430fe093d | Tu pedido de Wong, 2 De Mayo (T101) fue entregado | support@rappimail.com | Rappi receipt: Wong grocery order delivered Dec 2, total S/.32.78. | noise | TODO |  |
+| 1a23893ce2293dce | Final hours for your 50% Black Friday offer | no-reply@p.simplywall.st | Simply Wall St Black Friday promo: last chance for 50% off annual plans. | noise | TODO |  |
+| 1a238933b3bcb44b | Advancing US economic mobility in the age of AI | publishing@email.mckinsey.com | McKinsey newsletter: how AI could help close US economic mobility gaps. | fyi | TODO |  |
+| 1a2388945f1a1ea7 | Anti-Netanyahu coalition crumbling? | noreply@newsletter.polymarket.com | Polymarket newsletter: Eisenkot's bid to oust Netanyahu hits snag over Arab parties in coalition; still favored for PM but quick-deal odds fall. | fyi | TODO |  |
+| 1a2384588420ecf0 | Weekly Picks: 🧵 Why Reddit might be the internet's most underrated stock | no-reply@p.simplywall.st | Simply Wall St Weekly Picks: community thesis on Reddit as underrated attention-economy stock, plus 30 companies selling experiences AI can't replace. | fyi | TODO |  |
+| 1a238297ba9e012b | Travel’s 65-touchpoint customer journey | publishing@email.mckinsey.com | McKinsey Quarterly newsletter on the travel industry's 65-touchpoint customer journey. | fyi | TODO |  |
+| 1a2381ebf944c94e | Casi has alcanzado tu meta en CS50's Introduction to Programming with Python | edX@news.edx.org | edX automated nudge: you're close to your weekly learning goal in CS50 Python, come back to keep going. | noise | TODO |  |
+| 1a23815f9b14148c | ¡Últimos cupos! Curso especializado Libre Competencia y Represión de la Competencia Desleal - Inicio: 10 de Diciembre | cursos12.pbs@up.edu.pe | Universidad del Pacífico marketing: last seats for a specialized antitrust and unfair competition course starting Dec 10. | noise | TODO |  |
