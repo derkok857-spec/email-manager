@@ -1,6 +1,6 @@
 # Eval #1: Email Triage Classification
 
-Accuracy: 18 / 25 = 72.0%
+Accuracy: 19 / 26 = 73.1%
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1295,3 +1295,23 @@ Accuracy: 18 / 25 = 72.0%
 | 1a238297ba9e012b | Travel’s 65-touchpoint customer journey | publishing@email.mckinsey.com | McKinsey Quarterly newsletter on the travel industry's 65-touchpoint customer journey. | fyi | TODO |  |
 | 1a2381ebf944c94e | Casi has alcanzado tu meta en CS50's Introduction to Programming with Python | edX@news.edx.org | edX automated nudge: you're close to your weekly learning goal in CS50 Python, come back to keep going. | noise | TODO |  |
 | 1a23815f9b14148c | ¡Últimos cupos! Curso especializado Libre Competencia y Represión de la Competencia Desleal - Inicio: 10 de Diciembre | cursos12.pbs@up.edu.pe | Universidad del Pacífico marketing: last seats for a specialized antitrust and unfair competition course starting Dec 10. | noise | TODO |  |
+| 1a24b15a20b35daf | Best Buys: December 2026 | qualitycompounding@substack.com | Compounding Quality Substack monthly update on its Best Buys stock picks for December 2026. | fyi | TODO | |
+| 1a24af1b50e23832 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar notice: no events scheduled today, Sun Dec 6 2026. No content or action needed. | noise | TODO | |
+| 1a24a6f142080867 | New idea by Mihai_Iacob — check it out | noreply@tradingview.com | TradingView notification: Mihai_Iacob published a weekly BTCUSD idea on what Bitcoin's recent collapse should teach traders. | fyi | TODO | |
+| 1a249ce792cf4f7f | CFD Weekly: Payrolls unexpectedly fall, gold rebounds more than 4% from its lows | notification@promo1.bitget.com | Bitget CFD weekly: November US payrolls fell unexpectedly and wage growth slowed, gold rebounds 4%+; plus a gold prediction contest for $10K in rewards. | fyi | TODO | |
+| 1a249015a9bd64bd | "Me están EXTORSIONANDO... ¿CÓMO PUEDO VER QUIÉN ES?" | noreply@redditmail.com | Reddit digest of trending posts from r/Lima_Peru, r/cuentaleareddit and others. Generic engagement notification. | noise | TODO | |
+| 1a24809c71654f69 | Alphabet: The Market Still Prices A Search Company That No Longer Exists | account@seekingalpha.com | Seeking Alpha Must Reads: Alphabet rated Hold, $330 fair value implies ~10% upside, author prefers buying below $270. | fyi | TODO | |
+| 1a247d54b24aa6e6 | Chart of the Week: The $28 billion cost of preeclampsia | publishing@email.mckinsey.com | McKinsey Chart of the Week on the $28B economic cost of preeclampsia and rethinking maternal health spending. | fyi | TODO | |
+| 1a247bcd5c518201 | ChatGPT - Your subscription has ended | noreply@email.openai.com | OpenAI notice: ChatGPT Plus subscription ended, account downgraded to Free; optional link to renew. No action required. | fyi | TODO | |
+| 1a247b9609074789 | Remembering Lenny Mendonca: A legacy of ideas and impact | publishing@email.mckinsey.com | McKinsey tribute newsletter revisiting the contributions of former senior partner Lenny Mendonca. | fyi | TODO | |
+| 1a247690efc4c97e | Hola, revisa el estado de tu Cuenta BBVA aquí. | procesos@bbva.com.pe | BBVA sends Derek's latest savings account statement (PDF attached, opens with DNI). Informational, no reply. | fyi | TODO | |
+| 1a247099a84154c7 | How Coca-Cola stays ahead of the curve | publishing@email.mckinsey.com | McKinsey Highlights: how Coca-Cola stays ahead of consumer trends, plus the State of Fashion 2027 report. | fyi | TODO | |
+| 1a246fb6c1cf006c | 👟Tu próximo par favorito tiene algo de magia✨ | novedades@pe.falabella.com | Falabella retail promo: Días Mágicos sneaker deals on New Balance, adidas, PUMA. | noise | TODO | |
+| 1a246d8d190c3a71 | No dejes pasar estos precios solo por 48 horas 🛒✨ ¡Prepara tu alacena para compartir una Navidad deliciosa! | contacto@pe.tottus.com | Tottus supermarket promo: 48-hour Christmas pantry prices, plus loyalty points balance. | noise | TODO | |
+| 1a246be09802f819 | You still have time to get this deal | cnbcpro@response.cnbc.com | CNBC Pro subscription promo: 6 months for $79.99 (was $149.99), offer extension ends in a few days. | noise | TODO | |
+| 1a246ba86becccf8 | CFA Question of the Day | kaplanschweser@email.kaplanprofessional.com | Kaplan Schweser daily Level I CFA practice question (sales and purchases of...), career/exam prep content. | fyi | TODO | |
+| 1a246af794087563 | Get the total wealth management package with CNBC's All Access bundle | cnbc@response.cnbc.com | CNBC marketing email pitching the All Access bundle (CNBC Pro + Investing Club). | noise | TODO | |
+| 1a246a27226890af | 🎙️ Free Webinar: Investing in Monopolies with Tema | qualitycompounding@substack.com | Compounding Quality x Tema free webinar on the TOLL ETF and investing in monopolies, Tuesday Dec 8. Optional, no reply needed. | fyi | TODO | |
+| 1a246890dcba2cc1 | Hasta 10,000 Puntos te esperan🎁 | novedades@scotiabank.com.pe | Scotiabank marketing email: multiply credit card purchases x5 for up to 10,000 points. | noise | TODO | |
+| 1a2465c7e6bd4619 | Compounding Quality posted new notes | no-reply@substack.com | Substack notes from Compounding Quality: 25 things I wish I knew about investing 20 years ago (invest long term, stocks beat bonds). | fyi | TODO | |
+| 1a2465155beebe40 | Your EBITDA Changed. Which Operational KPI Saw It First? | newsletters-noreply@linkedin.com | LinkedIn newsletter (Bojan Radojicic): final part of a financial analysis series linking EBITDA changes to operational KPIs. | fyi | TODO | |
