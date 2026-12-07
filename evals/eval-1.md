@@ -1,6 +1,6 @@
 # Eval #1: Email Triage Classification
 
-Accuracy: 19 / 26 = 73.1%
+Accuracy: 18 / 25 = 72.0%
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1315,3 +1315,23 @@ Accuracy: 19 / 26 = 73.1%
 | 1a246890dcba2cc1 | Hasta 10,000 Puntos te esperan🎁 | novedades@scotiabank.com.pe | Scotiabank marketing email: multiply credit card purchases x5 for up to 10,000 points. | noise | TODO | |
 | 1a2465c7e6bd4619 | Compounding Quality posted new notes | no-reply@substack.com | Substack notes from Compounding Quality: 25 things I wish I knew about investing 20 years ago (invest long term, stocks beat bonds). | fyi | TODO | |
 | 1a2465155beebe40 | Your EBITDA Changed. Which Operational KPI Saw It First? | newsletters-noreply@linkedin.com | LinkedIn newsletter (Bojan Radojicic): final part of a financial analysis series linking EBITDA changes to operational KPIs. | fyi | TODO | |
+| 1a25060190ddf7b6 | IREN: Neoclouds to spend 40% less than previously forecast through 2030: Bloomberg | account@seekingalpha.com | Seeking Alpha breaking news: neocloud companies expected to spend about 40% less than previously forecast through 2030 as financing and permitting constraints bite; relevant to IREN. | fyi | TODO |  |
+| 1a24f46204379b08 | IREN Is Signaling The Top Of The AI Spend Cycle | account@seekingalpha.com | Seeking Alpha analysis: IREN's $20.3B backlog gives revenue visibility, but customer concentration and deployment delays suggest the AI capex cycle may be peaking. | fyi | TODO |  |
+| 1a24d2fb3673fdcb | Give Yourself A Raise With These Variable Payers | account@seekingalpha.com | Seeking Alpha Must Reads: variable-distribution funds and floating-rate preferreds as a way to capture income upside during market rallies. | fyi | TODO |  |
+| 1a25051e76b23758 | Our extended offer ends today | cnbcpro@response.cnbc.com | CNBC Pro subscription promo: 6 months for $79.99, offer extension ends today. Sales pitch, no action required. | noise | TODO |  |
+| 1a2504bc8f7beac1 | Markets Brace for Fed Week | newsletters-noreply@linkedin.com | Wall Street Oasis market snapshot via LinkedIn: markets positioning ahead of this week's Fed decision, plus market wrap and finance career content. | fyi | TODO |  |
+| 1a25044b6e2894a1 | Market that almost never sleeps | morningbid@thomsonreuters.com | Reuters Morning Bid US (Mike Dolan): 23-hour trading begins, what it means for US and global markets today. | fyi | TODO |  |
+| 1a24ffde1de46346 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar daily agenda: no events scheduled for Mon 7 Dec 2026. No content or action needed. | noise | TODO |  |
+| 1a24e0ad666eb0a8 | "Tonterías de yape" | noreply@redditmail.com | Reddit digest: r/Lima_Peru post complaining Yape now forces users to disable other apps before paying. Generic social digest. | noise | TODO |  |
+| 1a24ccf446b7695e | Remembering Warren Buffett (1930–2026) | publishing@email.mckinsey.com | McKinsey revisits a 2020 article in memory of Warren Buffett (1930-2026); investing and leadership lessons. | fyi | TODO |  |
+| 1a24c5ef61846772 | ¿Estamos ante otra burbuja inmobiliaria? | noreply@news.pablogiltrader.com | Pablo Gil newsletter: interview with the founder of Kategora on whether we are facing another real estate bubble. | fyi | TODO |  |
+| 1a24c5be777d9a0d | From start-up to succession: How founders can turn strategy into lasting value | publishing@email.mckinsey.com | McKinsey video: how founders can turn strategy into lasting value from start-up through succession. | fyi | TODO |  |
+| 1a24c39508d867ee | $10,000 funded account, one-time $90 fee | no-reply@email.kraken.com | Kraken marketing: $10,000 funded trading account for a one-time $90 fee. Product promo, no action required. | noise | TODO |  |
+| 1a24c26aa568cd7c | Casi has alcanzado tu meta en CS50's Introduction to Computer Science | edX@news.edx.org | edX automated nudge: almost reached weekly learning goal in CS50, come back to the course. No substantive content. | noise | TODO |  |
+| 1a25092fa5905102 | Want to sue over a pipeline? Good luck. | thedailydocket@thomsonreuters.com | Reuters/Westlaw Daily Docket: new permitting law changes the rules for pipeline litigation; legal news roundup. | fyi | TODO |  |
+| 1a2506ebf29ca750 | Ends Today: Save $150 on your membership | cnbcinvestingclub@response.cnbc.com | CNBC Investing Club promo: 1 year for $249.99, offer extension ends today. Sales pitch. | noise | TODO |  |
+| 1a24dc28a6a9ce7b | ¡Ya eres parte de Ripley Puntos Go! | tarjetaripley@banco-ripley.com.pe | Banco Ripley marketing: welcome to Ripley Puntos Go loyalty program, with credit card TCEA disclosures. Banking product pitch. | noise | TODO |  |
+| 1a24dbe7f3e538f3 | [V] More time in the garden | support@vinhgiang.com | Vinh Giang self-improvement marketing email: 'one of the biggest game changers for my mind'. No substantive relevance. | noise | TODO |  |
+| 1a24cdeff50fc45b | Final Reminder: Don't forget to use your $25! | donotreply@mail.whatnot.com | Whatnot e-commerce reminder to spend $25 referral credit in the app. | noise | TODO |  |
+| 1a24be0d89bc20b9 | CFA Question of the Day | KaplanSchweser@email.kaplanprofessional.com | Kaplan Schweser daily Level I CFA prep practice question. | fyi | TODO |  |
+| 1a24bde9ac9a030c | Get Daily CFA Practice in Your Inbox—at No Cost | KaplanSchweser@email.kaplanprofessional.com | Kaplan Schweser promo to sign up for the free CFA Question of the Day emails. | noise | TODO |  |
