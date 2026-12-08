@@ -181,3 +181,22 @@ Average score: 13.4 / 16
 - Actionability: 1 - Replying to no-reply@uber.com does nothing; the only real action is logging in, so the draft cannot move anything forward.
 
 ---
+## Your trial for LinkedIn: Community & Network will end on Dec 14, 2026 (ThreadId: 1a252a2304ccabbe)
+
+**From:** googleplay-noreply@google.com
+**Incoming:** Google Play reminds Derek that his LinkedIn Premium Business Monthly trial ends Dec 14, 2026 and he will be charged automatically unless he cancels.
+**Draft:**
+> Hi Google Play team,
+>
+> Thanks for the heads up. I'm still deciding on LinkedIn Premium Business before the Dec 14 charge. Can you confirm the monthly price and that canceling before then means I won't be billed?
+>
+> Thanks,
+> Derek
+
+**Scores (total: 13/16):**
+- Tone: 3 - Natural and direct with contractions, though "Thanks for the heads up" is a bit stock.
+- Length: 4 - Short, matching a brief automated reminder.
+- Context: 4 - References the specific plan, the Dec 14 date and the auto-charge with no hallucination.
+- Actionability: 2 - Asks clear questions, but a no-reply address won't answer; the real action is canceling or keeping the trial in Google Play.
+
+---
