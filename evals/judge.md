@@ -1,6 +1,6 @@
 # Eval #2: Reply Draft Quality (LLM-as-Judge)
 
-Average score: 13.4 / 16
+Average score: 13.5 / 16
 
 ---
 
@@ -198,5 +198,25 @@ Average score: 13.4 / 16
 - Length: 4 - Short, matching a brief automated reminder.
 - Context: 4 - References the specific plan, the Dec 14 date and the auto-charge with no hallucination.
 - Actionability: 2 - Asks clear questions, but a no-reply address won't answer; the real action is canceling or keeping the trial in Google Play.
+
+---
+
+## What should we build next? (ThreadId: 1a2591cbf89eb3c5)
+
+**From:** boots@mail.boot.dev
+**Incoming:** Boot.dev asks Derek to reply with the feature or course he'd most like them to build next.
+**Draft:**
+> Hi Boots,
+>
+> My vote: a course on building AI agents and LLM apps in Python. Tool calling, evals, wiring APIs together, that kind of thing. I'd also love more data analysis content geared toward finance and markets.
+>
+> Thanks for asking!
+> Derek
+
+**Scores (total: 15/16):**
+- Tone: 4 - Casual and natural, matches Boot.dev's playful tone with no AI tells.
+- Length: 4 - A few lines, right for an email that asked for a one-line reply.
+- Context: 4 - Directly answers the "what should we build" ask and ties into their new Data Analysis path.
+- Actionability: 3 - Gives a concrete answer, but the specific course preference is inferred and Derek should confirm it before sending.
 
 ---
