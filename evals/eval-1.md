@@ -1,6 +1,6 @@
 # Eval #1: Email Triage Classification
 
-Accuracy: 18 / 25 = 72.0%
+Accuracy: (pending labels)
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1415,3 +1415,23 @@ Accuracy: 18 / 25 = 72.0%
 | 1a260dde6a864df0 | IREN: Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more | account@seekingalpha.com | SA Breaking News midday: main averages in the red after CPI showed persistent inflation; Broadcom rallies, Nvidia chip prices surge on China black market. | fyi | TODO |  |
 | 1a26183e0bb642a7 | Shutdown fever | noreply@newsletter.polymarket.com | Polymarket newsletter: prediction-market take on government shutdown odds after a failed House spending vote. | fyi | TODO |  |
 | 1a2616e36541ba17 | Heeding the call to serve: An interview with Doug Beck | publishing@email.mckinsey.com | McKinsey interview with Doug Beck exploring servant leadership in action. | fyi | TODO |  |
+| 1a26a5b2f3de7dc3 | How I Built a Working Accounts Payable Automation in Claude (Part 1 of 2) | newsletters-noreply@linkedin.com | LinkedIn newsletter (Bojan Radojicic): first of a two-part series on designing and building an accounts payable automation workflow in Claude. | fyi | TODO |  |
+| 1a26a39f00c6b505 | 50% off: Head Start Holiday sale ends tomorrow | certificates@email.masterclass.com | MasterClass holiday sale promo: 50% off memberships, ends tomorrow; pitches AI agent courses. | noise | TODO |  |
+| 1a26a239e22af7c8 | Senate passes bill to avert shutdown | dailybriefing@thomsonreuters.com | Reuters Weekend Briefing: Senate passes bill to avert government shutdown, plus how AI is confounding mathematicians and other weekend news. | fyi | TODO |  |
+| 1a269b766fc23321 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar notice: no events scheduled for today, Sat Dec 12 2026. | noise | TODO |  |
+| 1a268f287803b055 | When Does a Finance Professional's Salary Double? The Real Impact of Certification | newsletters-noreply@linkedin.com | LinkedIn newsletter (Ganesh Nayak, FRM): how professional certifications relate to finance career progression and salary growth. | fyi | TODO |  |
+| 1a26885ebb1d7fd1 | INTERNS 2027- Feria II en Abbott Laboratories | donotreply@match.indeed.com | Indeed job alert: Abbott Laboratories INTERNS 2027 - Feria II role suggested as a match; generic invite to apply, no deadline. | fyi | TODO |  |
+| 1a26885e69f664e4 | Practicante Preprofesional de Excelencia Operativa - Lima en Grupo Pacasmayo | donotreply@match.indeed.com | Indeed job alert: Grupo Pacasmayo pre-professional operational excellence intern role in Lima suggested as a match; no deadline. | fyi | TODO |  |
+| 1a2687c4ee6e94bf | Eric Chung, VP of AI Computing, is popular in your network | messages-noreply@linkedin.com | LinkedIn engagement notification suggesting profiles to follow (NVIDIA and BlackRock professionals). | noise | TODO |  |
+| 1a267fc2bd77adb5 | "¿ganar S/. 1700 al mes es un buen sueldo para alguien de 40 años? Estudié ..." | noreply@redditmail.com | Reddit digest: r/Lima_Peru post asking whether S/. 1700/month is a good salary at 40. | noise | TODO |  |
+| 1a2676d8a607a1c7 | Not too big or too small: The Goldilocks level for rewiring government | publishing@email.mckinsey.com | McKinsey newsletter: 4 key moves for finding the right scale when rewiring government operations. | fyi | TODO |  |
+| 1a26761ce36aefa6 | 🚨¡Alerta de precios! Llegaron los Días F a Falabella💚 | novedades@pe.falabella.com | Falabella retail promo: Días F sale with discounts on thousands of products. | noise | TODO |  |
+| 1a267026c3de4e13 | The ideas that shaped the CFO agenda in 2026 | publishing@email.mckinsey.com | McKinsey newsletter: roundup of the ideas driving the CFO conversation in 2026. | fyi | TODO |  |
+| 1a266f306ac89105 | ¡Regresa Toybank de Scotiabank!🧸🎄 | novedades@scotiabank.com.pe | Scotiabank holiday promo: Toybank rewards for saving and purchases. | noise | TODO |  |
+| 1a266f00bd48e8d9 | SCHD: Nowhere To Hide In A Brutal Market | account@seekingalpha.com | Seeking Alpha Must Reads: Schwab US Dividend Equity ETF (SCHD) 6% pullback creates entry points for long-term investors. | fyi | TODO |  |
+| 1a266d9104dfdf42 | IREN drops 10% as post-Nvidia filing slide continues | account@seekingalpha.com | SA Breaking News: IREN Limited lost 10% Friday, extending neocloud peers' decline after an Nvidia filing. | fyi | TODO |  |
+| 1a266d711010f2d3 | Penguin Solutions falls 9%, extending recent slide | account@seekingalpha.com | SA Breaking News: AI infrastructure company Penguin Solutions (PENG) slid 9% Friday to $35.50. | fyi | TODO |  |
+| 1a266ce6c8499bc8 | 🎁 ¡Mañana! Un regalo de Carolina Herrera te espera... ✨ | novedades@pe.falabella.com | Falabella beauty event promo: Carolina Herrera gift for the first 20 attendees tomorrow. | noise | TODO |  |
+| 1a266a7f8ddcc5a3 | Thank you, Warren | no-reply@p.simplywall.st | Simply Wall St newsletter: tribute to Warren Buffett and lessons from six decades of long-term investing. | fyi | TODO |  |
+| 1a266a6b0b7f4075 | Opina sobre tu Mica Para Samsung A54 Protector De Pantalla Og Glass | no-reply@mercadolibre.com | Mercado Libre asks Derek to review a purchased Samsung A54 screen protector. | noise | TODO |  |
+| 1a266a4c8d2b2dc3 | Aprovecha los Días Tottus💚🤩 Hasta 30% dscto en pavo Tottus y Redondos🦃 | contacto@pe.tottus.com | Tottus supermarket promo: up to 30% off turkey, valid Dec 10-13 in app and online. | noise | TODO |  |
