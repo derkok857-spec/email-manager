@@ -214,5 +214,5 @@ Accuracy: (pending labels)
 | 1a2771328b4591b8 | ¡El mundo te espera! | novedades@scotiabank.com.pe | Scotiabank credit card promo: up to 12 interest-free installments on travel. | noise | TODO | |
 | 1a276f3d559598c3 | Retail banking: Is remote advisory the key to keeping your customers? | publishing@email.mckinsey.com | McKinsey insights newsletter on retail banking: whether remote advisory keeps customers while preserving the human touch. | fyi | TODO | |
 | 1a276df24b0f57f0 | 🤫 Tu Navidad esconde una sorpresa | samsunglatam@pe.email.samsung.com | Samsung Christmas promo with secret discount code REGALO120. | noise | TODO | |
-| 1a27690f84f3554e | Consumer and retail in 2026: A road map for what’s next | publishing@email.mckinsey.com | McKinsey insights newsletter: what's driving the conversation in consumer and retail, a road map for 2027. | fyi | TODO | |
+| 1a27690f84f3554e | Consumer and retail in 2026: A road map for what’s next | publishing@email.mckinsey.com | McKinsey insights newsletter: what's driving the conversation in consumer and retail, a road map for what comes next in 2026. | fyi | TODO | |
 | 1a2767a03c7b6a7e | 💣¡Último día! Días F se despide con todo 🔥 | novedades@pe.falabella.com | Falabella retail promo: last day of Días F sale, best offers end today. | noise | TODO | |
