@@ -1,6 +1,6 @@
 # Eval #1: Email Triage Classification
 
-Accuracy: 18 / 25 = 72.0%
+Accuracy: (pending labels)
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1474,3 +1474,23 @@ Accuracy: 18 / 25 = 72.0%
 | 1a2713e68629bc94 | Your LinkedIn: Community & Network subscription will be canceled | googleplay-noreply@google.com | Automated Google Play notice: LinkedIn subscription will be canceled on Dec 14, 2026. Confirmation only, no action needed. | noise | TODO |  |
 | 1a2713bb6c64e8f9 | Oracle's Stock May See A Big Rally After It Reports Quarterly Results | account@seekingalpha.com | Seeking Alpha Must Reads: Oracle could rally after fiscal Q2 earnings if results and guidance avoid materially negative surprises. | fyi | TODO |  |
 | 1a270e6c933c3f74 | The ideas that shaped the CMO agenda in 2026 | publishing@email.mckinsey.com | McKinsey year-in-review newsletter: top ideas driving the conversation for CMOs in 2026. Marketing-leadership content, not markets/AI news. | noise | TODO |  |
+| 1a27ee28b81f506d | America's newest export? Culture wars. | thedailydocket@thomsonreuters.com | Reuters Daily Docket legal newsletter: 146 cases in 32 countries tied to US culture-war litigation groups, plus legal news roundup. | fyi | TODO |  |
+| 1a27eb1601dd9264 | The Dow Erases Its 2026 Gains | newsletters-noreply@linkedin.com | Wall Street Oasis market snapshot via LinkedIn: Dow wipes out its 2026 gains; plus a promoted "guaranteed job offer" bootcamp ad. | fyi | TODO |  |
+| 1a27eaabc273c2c8 | Christmas Sale for Momentum | maker@hello.design.com | Design.com marketing email: 88% off Momentum design templates before Christmas. | noise | TODO |  |
+| 1a27e9de0f929540 | Nvidia halved | morningbid@thomsonreuters.com | Reuters Morning Bid US newsletter by Mike Dolan: what matters in US and global markets today, led by Nvidia's sharp decline. | fyi | TODO |  |
+| 1a27e6994eee7397 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar notice: no events scheduled today, Dec 16 2026. No content or action needed. | noise | TODO |  |
+| 1a27e0cf564c60e0 | The All-Nighter | qualitycompounding@substack.com | Compounding Quality investing newsletter: "Getting ready for G-Day" stock investing piece. | fyi | TODO |  |
+| 1a27d9784e084e99 | Banking’s AI safety challenge, fighting preeclampsia, and making AI forecasts pay | publishing@email.mckinsey.com | McKinsey Perspectives newsletter: AI safety in banking, making AI forecasts pay off, and a healthcare piece. | fyi | TODO |  |
+| 1a27d8ea74fd0ef4 | New idea by Mihai_Iacob — check it out | noreply@tradingview.com | TradingView notification: Mihai_Iacob published a gold (XAUUSD) idea, "When Bulls Fail to Deliver, Pay Attention!" | fyi | TODO |  |
+| 1a27d1f5c848ed83 | Practicante Profesional en Falabella Corporativo Perú | donotreply@match.indeed.com | Indeed job-match alert: Practicante Profesional role at Falabella Corporativo Perú, suggests applying. Automated alert, no direct ask. | fyi | TODO |  |
+| 1a27d1f5a9d9d1b6 | Practicante Comercial en l'Oréal | donotreply@match.indeed.com | Indeed job-match alert: Practicante Comercial role at L'Oréal, suggests applying. Automated alert, no direct ask. | fyi | TODO |  |
+| 1a27ccbbc9ed2654 | PBS \| Programa Ejecutivo en Gestión Financiera - Inicio 9 de marzo (Preventa 2027) | j.carbajalgo@up.edu.pe | Pacífico Business School marketing email: presale for an executive financial management program starting March 9, 2027. | noise | TODO |  |
+| 1a27cbf4cee519ee | Actualización de su pedido en Papa Johns Perú | noreply@papajohns.com.pe | Papa Johns order status updates: order in preparation, then ready for pickup. Automated, no action. | noise | TODO |  |
+| 1a27c718d7bc1cc7 | "Actualizacion caso de extorsion" | noreply@redditmail.com | Automated Reddit digest of r/Lima_Peru and r/programacion posts; no direct ask. | noise | TODO |  |
+| 1a27c7002c53235d | Hasta S/200 dcto para ti🎁 | novedades@scotiabank.com.pe | Scotiabank marketing email: up to S/200 off Mercado Libre Christmas purchases with a Scotiabank credit card. | noise | TODO |  |
+| 1a27c5bf4ce8e19b | Do you still want what you wanted? | support@vinhgiang.com | Vinh Giang self-improvement marketing email about setting 2027 goals. | noise | TODO |  |
+| 1a27c4437567a6c1 | ¡Regala más beneficios!🎁 | novedades@scotiabank.com.pe | Scotiabank marketing email: give an additional card and get 1,000 Scotia Points. | noise | TODO |  |
+| 1a27c39fc9566d37 | 👤 Someone at La Positiva Seguros you may know | messages-noreply@linkedin.com | LinkedIn "people you may know" suggestion: Daniel Trujillo, CFA, CAIA, Deputy CIO at La Positiva Seguros. Generic social prompt. | noise | TODO |  |
+| 1a27c0f3232fec74 | Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group | publishing@email.mckinsey.com | McKinsey newsletter: leadership profile of Figen Ulgen driving change at Daiichi Life Group. | fyi | TODO |  |
+| 1a27b929243d6720 | Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility | account@seekingalpha.com | Seeking Alpha Must Reads: analyst drops Sell rating on Nvidia after steep decline but stops short of Buy given downside risk. | fyi | TODO |  |
+| 1a27b85e636c6970 | You’re invited! Join us for a McKinsey Live session previewing Davos 2027 | publishing@email.mckinsey.com | McKinsey Live webinar invite previewing Davos 2027 themes; optional registration, no deadline-driven ask. | fyi | TODO |  |
