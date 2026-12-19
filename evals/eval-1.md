@@ -1,6 +1,6 @@
 # Eval #1: Email Triage Classification
 
-Accuracy: (pending labels)
+Accuracy: 18 / 25 = 72.0%
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1494,3 +1494,23 @@ Accuracy: (pending labels)
 | 1a27c0f3232fec74 | Where trailblazer meets tradition: Figen Ulgen at Daiichi Life Group | publishing@email.mckinsey.com | McKinsey newsletter: leadership profile of Figen Ulgen driving change at Daiichi Life Group. | fyi | TODO |  |
 | 1a27b929243d6720 | Nvidia: Sell Rating Is Gone, And So Is The Aura Of Invincibility | account@seekingalpha.com | Seeking Alpha Must Reads: analyst drops Sell rating on Nvidia after steep decline but stops short of Buy given downside risk. | fyi | TODO |  |
 | 1a27b85e636c6970 | You’re invited! Join us for a McKinsey Live session previewing Davos 2027 | publishing@email.mckinsey.com | McKinsey Live webinar invite previewing Davos 2027 themes; optional registration, no deadline-driven ask. | fyi | TODO |  |
+| 1a28e67d9cf83c02 | Auditing & Reconciling Your AP Automation Engine (Part 2 of 2) | newsletters-noreply@linkedin.com | Bojan Radojicic LinkedIn newsletter: concluding part of a two-part series on auditing and reconciling an accounts payable automation engine. | fyi | TODO | |
+| 1a28e2f1d502f01a | Duped into fighting Russia’s war | dailybriefing@thomsonreuters.com | Reuters Weekend Briefing: people duped into fighting Russia's war, young people fearing AI is taking their jobs, JD Vance to address young voters, weekend news roundup. | fyi | TODO | |
+| 1a28dc8cbbc22425 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar agenda: no events scheduled today, Sat Dec 19 2026. No content or action needed. | noise | TODO | |
+| 1a28bd2e94058eea | "Nos estan atacando 🗣" | noreply@redditmail.com | Reddit digest from r/Lima_Peru: user post claiming widely used sites and companies are suffering mass attacks and data theft with no media coverage. | noise | TODO | |
+| 1a28b81f8f43c365 | ¡Hasta 3,000 Puntos te esperan!🎁 | novedades@scotiabank.com.pe | Scotiabank credit card promo: buy in installments with your Scotiabank card and earn up to 3,000 points. | noise | TODO | |
+| 1a28b452fb19bd1c | 🔒 Tu acceso exclusivo termina este domingo | samsunglatam@pe.email.samsung.com | Samsung retail promo: take advantage of your exclusive offers before December 20. | noise | TODO | |
+| 1a28b3b82b74677a | ¡Nos guardamos algo para ti! 👀 | notificacion@pchujoy.com | PChuJoy marketing email: weekly prizes and daily benefits promo, social links. No substantive content. | noise | TODO | |
+| 1a28b24e781cf13e | The future of marketing: Unlocking enterprise growth with AI | publishing@email.mckinsey.com | McKinsey newsletter: 4 themes on how AI is reshaping marketing and unlocking enterprise growth. | fyi | TODO | |
+| 1a28b0592c258752 | If I Retired Today, I'd Buy These 4 Stocks And 1 ETF | account@seekingalpha.com | Seeking Alpha Must Reads: prioritize safe, growing dividends over an 8% yield shortcut; 4 stocks and 1 ETF for retirement income, plus a Premium upsell. | fyi | TODO | |
+| 1a28b03a4b1677ee | 4 criteria to buy a stock | support@lc.paulmartinelli.net | Paul Martinelli promo funnel email pitching his "FLIP test" (Financials, etc.) checklist for buying stocks; marketing-driven. | noise | TODO | |
+| 1a28aebf26f9b36d | Supa Update December 2026 | welcome@supabase.com | Supabase monthly newsletter: everything that happened in the last month at Supabase (product and platform updates). | fyi | TODO | |
+| 1a28ad154273eaf1 | Sundar Pichai, CEO, is popular in your network | messages-noreply@linkedin.com | LinkedIn engagement notification: "Check out your recommendations, Derek" highlighting popular profiles in your network. | noise | TODO | |
+| 1a28acb437a2a1c9 | Santa encontró S/200 dcto🎄 | novedades@scotiabank.com.pe | Scotiabank promo: 15% off at Mercado Libre with your Scotiabank credit card. | noise | TODO | |
+| 1a28ac143de1ff66 | Reminder: Coinbase Spot Trading Maintenance | no-reply@info.coinbase.com | Coinbase reminder: on December 19, spot trading will be under maintenance and temporarily unavailable. | fyi | TODO | |
+| 1a28ab70d26accb7 | McKinsey Global Institute: 2026 in charts | publishing@email.mckinsey.com | McKinsey Global Institute newsletter: a look back at 2026 through data and charts. | fyi | TODO | |
+| 1a28aa40ef1a8540 | Lead with purpose in 2027: Explore Adaptive Leadership & Climate Leadership | harvardonline@mail.harvardonline.harvard.edu | Harvard Online course marketing: adaptive leadership and climate leadership programs for 2027. | noise | TODO | |
+| 1a28a8e17f02ed86 | Start 2027 getting better results from AI | learn@itr.mail.codecademy.com | Codecademy end-of-year sale: 50% off a year of Pro through December 25, promoting a one-hour AI course. | noise | TODO | |
+| 1a28a8c4d2591f23 | 🚨Price Alert: XPeng is up big today. What you need to know | support@stockstory.org | StockStory price alert: XPeng and other stocks jumped in the afternoon session as a US market rebound extended into a third day. | fyi | TODO | |
+| 1a28a8a67f3edf20 | New on Quiver: See Which Bills in Congress Could Move Your Stocks | info@quiverquant.com | Quiver Quantitative platform update: new Political Exposure dashboard flags companies each bill in Congress could affect, with three ways traders might use it. | fyi | TODO | |
+| 1a28a55ab533988b | Búsqueda de ofertas en automático 🤖 | no-reply@sender.skyscanner.com | Skyscanner marketing email promoting automated flight price tracking. | noise | TODO | |
