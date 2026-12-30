@@ -239,3 +239,23 @@ Average score: 13.6 / 16
 - Actionability: 3 - Closes the loop, but the real action is paying the balance and the reply goes to an automated sender.
 
 ---
+
+## Welcome to Stock Challenge 2027! 🎯 (ThreadId: 1a2c4bb637dc008c)
+
+**From:** noreply@dc-economics.com
+**Incoming:** DC Economics confirms Derek is registered for Stock Challenge 2027 and asks him to pick his stocks in the app.
+**Draft:**
+> Hi DC Economics team,
+>
+> Thanks, glad to be in. I'll get my picks in through the app. What's the deadline to submit them, and can I change them after that?
+>
+> Thanks,
+> Derek
+
+**Scores (total: 14/16):**
+- Tone: 4 - Casual and natural, uses contractions, no AI tells.
+- Length: 4 - Three short sentences, in line with a brief welcome email.
+- Context: 4 - Responds to the stock pick request and asks about the deadline the email leaves out.
+- Actionability: 2 - Asks the right question, but the sender is a no-reply address, so the real step is picking stocks in the app.
+
+---
