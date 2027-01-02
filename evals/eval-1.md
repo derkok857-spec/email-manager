@@ -4,6 +4,26 @@ Accuracy: 18 / 25 = 72.0%
 
 | ThreadId | Subject | Sender | IncomingEmail | AICategorization | HumanCategorization | Accuracy |
 | --- | --- | --- | --- | --- | --- | --- |
+| 1a2d659449d48643 | Nico Caprez, VP Global AI Infrastructure Growth, is popular in your network | messages-noreply@linkedin.com | LinkedIn follow recommendations. Generic engagement notification. | noise | TODO |  |
+| 1a2d64629cf866a6 | US, Israel reignite war on Iran | dailybriefing@thomsonreuters.com | Reuters Weekend Briefing: new US and Israeli strikes on Iran, oil supply risk, strikes on Cuba, US chip curbs on China become law, Democrats take control of Congress. | fyi | TODO |  |
+| 1a2d5eb69d61a031 | 👤 Someone at Interbank you may know | messages-noreply@linkedin.com | LinkedIn people-you-may-know suggestion. Generic engagement notification. | noise | TODO |  |
+| 1a2d5e59fa4c4108 | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar agenda: no events scheduled for Saturday, Jan 2. | noise | TODO |  |
+| 1a2d5b2754ceb854 | CFD Weekly: S&P 500 Rallies About 7% in a Week | notification@promo1.bitget.com | Bitget CFD weekly: S&P 500 rebound led by tech, hawkish December Fed minutes, rate hike pricing, dollar index and gold levels to watch. | fyi | TODO |  |
+| 1a2d4a5f28c4705f | Practicante Pre Profesional Riesgos Wealth Management en Scotiabank | donotreply@match.indeed.com | Indeed job match: pre-professional internship in Wealth Management risk at Scotiabank, Santiago de Surco. Automated suggestion, no deadline stated. | fyi | TODO |  |
+| 1a2d4093016e3186 | Alerta de seguridad | no-reply@accounts.google.com | Google security alert: Gallery Cloud Sync was granted access to some Google Account data. Review account activity if the access is not recognized. | fyi | TODO |  |
+| 1a2d3f37b9430d72 | "Trabaje en un call center de estafas, preguntame lo que quieras" | noreply@redditmail.com | Reddit digest led by an r/Lima_Peru post about working in a scam call center. Generic engagement email. | noise | TODO |  |
+| 1a2d37f37f986548 | Hey Derek, what will you build in 2027? | lane@mail.boot.dev | Boot.dev promo: three New Year resolutions plus a 35% off code. Rhetorical question, no reply needed. | noise | TODO |  |
+| 1a2d37015587dbc2 | Constancia de operación transferencia PLIN | procesos@bbva.com.pe | BBVA automated receipt for a completed PLIN transfer. No action requested. | fyi | TODO |  |
+| 1a2d36df1d5b7f24 | Constancia de operación - Transferencia a otros bancos | notificaciones@efectibank.pe | Financiera Efectiva automated receipt for a completed transfer to another bank. No action requested. | fyi | TODO |  |
+| 1a2d36ab8d5ca25c | Limited time: 3 days of free Abacus AI access - No Card Required | help@abacus.ai | Abacus AI promo: three days of free tier access for a dormant signup. Optional offer. | noise | TODO |  |
+| 1a2d36a9ea399df6 | Inicio de sesión exitoso | notificaciones@efectibank.pe | Two Financiera Efectiva automated notices of a successful login. Image-only template, no stated action. | fyi | TODO |  |
+| 1a2d329b294fa668 | ¿Plan de viernes por la noche? | disneyplus@messaging.disneyplus.com | Disney+ viewing recommendation. Marketing email. | noise | TODO |  |
+| 1a2d316d6a5a309f | Nike: Being 'More Inclusive' Damaged The Brand | account@seekingalpha.com | Seeking Alpha Must Reads: Nike sell rating on deteriorating fundamentals and brand dilution, plus a Premium trial offer. | fyi | TODO |  |
+| 1a2d2331e8de1cc4 | San Fernando - La buena Familia y Mibanco están buscando personal | no_reply@bumeran.com | Bumeran job alert: workplace safety supervisor at San Fernando and senior IT integration platforms analyst at Mibanco. No deadline. | fyi | TODO |  |
+| 1a2d1fbfb662199a | Binance Wallet suspends crypto relay services after security incident | newsletters@email.reuters.com | Reuters Global Investor: Binance Wallet suspended a service provided by third-party Relay Protocol following a security incident. | fyi | TODO |  |
+| 1a2d1ef4d4ca443c | In case you missed it: Insights to drive impact in 2027 | publishing@email.mckinsey.com | McKinsey 2027 growth road map: curated insights by role and industry, plus signup for its Davos Daily series. | fyi | TODO |  |
+| 1a2d1d378333c8e0 | 🔥 Solo por hoy: hasta 4.80% TREA | novedades@scotiabank.com.pe | Scotiabank promo: special one-day rate on term deposits, up to 4.80% TREA. | noise | TODO |  |
+| 1a2d1c895985e490 | Happy New Year! Your 35% off code is here | boots@mail.boot.dev | Boot.dev promo: 35% off code valid through January 8, plus a badge challenge. | noise | TODO |  |
 | 1a25a9ac5b922d20 | Stocks Rebound Ahead of the Fed | newsletters-noreply@linkedin.com | Wall Street Oasis market snapshot via LinkedIn: stocks rebound ahead of the Fed decision, plus a promoted guaranteed-job-offer bootcamp ad. | fyi | TODO |  |
 | 1a25a915e9fcf09b | Screws tighten | morningbid@thomsonreuters.com | Reuters Morning Bid US by Mike Dolan: Fed hike looms as Nvidia feels heat; what matters in US and global markets today. | fyi | TODO |  |
 | 1a25a5307e529d7b | No tienes ningún evento programado para hoy. | calendar-notification@google.com | Automated Google Calendar daily agenda: no events scheduled today, Wed Dec 9 2026. No content or action needed. | noise | TODO |  |
